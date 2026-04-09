@@ -3,3 +3,13 @@
 /Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/week10CS401.AssemblyInfo.cs
 /Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/week10CS401.csproj.CoreCompileInputs.cache
 /Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/week10CS401.sourcelink.json
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/bin/Debug/net10.0/week10CS401
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/bin/Debug/net10.0/week10CS401.deps.json
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/bin/Debug/net10.0/week10CS401.runtimeconfig.json
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/bin/Debug/net10.0/week10CS401.dll
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/bin/Debug/net10.0/week10CS401.pdb
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/week10CS401.dll
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/refint/week10CS401.dll
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/week10CS401.pdb
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/week10CS401.genruntimeconfig.cache
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/ref/week10CS401.dll
