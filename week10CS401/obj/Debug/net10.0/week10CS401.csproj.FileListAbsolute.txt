@@ -1,0 +1,5 @@
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/week10CS401.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/week10CS401.AssemblyInfoInputs.cache
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/week10CS401.AssemblyInfo.cs
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/week10CS401.csproj.CoreCompileInputs.cache
+/Users/lisa/Desktop/cs210/week10CS401/week10CS401/obj/Debug/net10.0/week10CS401.sourcelink.json
